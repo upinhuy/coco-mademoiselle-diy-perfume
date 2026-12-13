@@ -12,8 +12,8 @@ Build it in three pours - base, heart, top - so you smell the scent pyramid form
 
 1. Pour the vodka into the bottle.
 2. Base first: 3 drops patchouli, 2 drops vetiver, 2 drops vanilla, 2 drops white musk oil. Swirl 10 seconds.
-3. Heart next: 3 drops rose, 3 drops jasmine, 2 drops lychee fragrance oil. Swirl again.
-4. Top last: 6 drops sweet orange, 4 drops bergamot. Cap and shake 30 seconds.
+3. Heart next: 3 drops May rose, 3 drops jasmine, 2 drops lychee fragrance oil. Swirl again.
+4. Top last: 6 drops Sicilian orange, 4 drops bergamot. Cap and shake 30 seconds.
 5. Spray once on your wrist, wait 5 minutes, then enjoy. Use it today; it deepens after a night on the shelf."""
 
 
